@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#F5F5F5"
+    android:layout_marginBottom="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Mã hóa đơn -->
+    <TextView
+        android:id="@+id/tvMa"
+        android:text="HDN001"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Ngày nhập -->
+    <TextView
+        android:id="@+id/tvNgayNhap"
+        android:text="Ngày: 23/06/2026"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Nhà cung cấp -->
+    <TextView
+        android:id="@+id/tvNCC"
+        android:text="Nhà cung cấp: Samsung VN"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Nhân viên -->
+    <TextView
+        android:id="@+id/tvNV"
+        android:text="Nhân viên: Nguyễn Văn A"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Tổng tiền -->
+    <TextView
+        android:id="@+id/tvTongTien"
+        android:text="Tổng tiền: 12,000,000 đ"
+        android:textStyle="bold"
+        android:textColor="#D32F2F"
+        android:layout_marginTop="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

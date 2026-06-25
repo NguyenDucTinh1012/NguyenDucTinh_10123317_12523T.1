@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Khi được nhấn hoặc click -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#0D5EF2"/> <!-- Màu xanh đậm khi nhấn -->
+            <corners android:radius="40dp"/>
+        </shape>
+    </item>
+    <!-- Trạng thái bình thường -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#00EAFD"
+                android:centerColor="#8CE4E4"
+                android:endColor="#0D5EF2"/>
+            <corners android:radius="40dp"/>
+        </shape>
+    </item>
+</selector>
